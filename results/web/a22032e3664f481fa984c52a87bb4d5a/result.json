@@ -1,0 +1,49 @@
+{
+  "text": "",
+  "heat": "",
+  "confidence": 0.0,
+  "rotation": 0,
+  "status": "error",
+  "items": [],
+  "error": "No module named 'paddleocr'",
+  "filename": "Труба №19024 Плавка №2023-В203536 Лист №191601000.jpg",
+  "elapsed_seconds": 0.07535870000720024,
+  "sheet_id": "",
+  "sheet_status": "not_found",
+  "sheet_source": "unknown",
+  "sheet_confidence": null,
+  "sheet_raw": "",
+  "sheet_candidates": [],
+  "file_name": "Труба №19024 Плавка №2023-В203536 Лист №191601000.jpg",
+  "job_id": "a22032e3664f481fa984c52a87bb4d5a",
+  "image_url": "/api/jobs/a22032e3664f481fa984c52a87bb4d5a/image",
+  "image_width": 1280,
+  "image_height": 720,
+  "regions": [],
+  "comparison": {
+    "hints": {
+      "heat_id": "В203536",
+      "heat_year": 2023,
+      "sheet_id": "191601000"
+    },
+    "fields": {
+      "heat_id": {
+        "ocr": null,
+        "filename": "В203536",
+        "status": "not_found"
+      },
+      "heat_year": {
+        "ocr": null,
+        "filename": 2023,
+        "status": "not_found"
+      },
+      "sheet_id": {
+        "ocr": "",
+        "filename": "191601000",
+        "status": "not_found"
+      }
+    }
+  },
+  "csv_url": "/api/jobs/a22032e3664f481fa984c52a87bb4d5a/results.csv",
+  "json_url": "/api/jobs/a22032e3664f481fa984c52a87bb4d5a/result.json"
+}

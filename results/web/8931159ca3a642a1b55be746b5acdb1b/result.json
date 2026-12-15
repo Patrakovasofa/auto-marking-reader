@@ -1,0 +1,242 @@
+{
+  "text": "ММК 17Г1С-У\n2023-В105989 100\n19090-300",
+  "heat": "2023-В105989",
+  "heat_id": "В105989",
+  "heat_year": 2023,
+  "heat_year_source": "ocr",
+  "heat_raw": "2023-В105989",
+  "heat_suffix": "",
+  "heat_corrections": [],
+  "heat_ambiguous": false,
+  "heat_candidates": [
+    {
+      "heat_id": "В105989",
+      "suffix": "",
+      "corrections": [],
+      "heat_year": 2023,
+      "raw": "2023-В105989"
+    }
+  ],
+  "confidence": 0.984890909658538,
+  "rotation": 0,
+  "status": "ok",
+  "items": [
+    {
+      "text": "ММК 17Г1С-У",
+      "confidence": 0.997393786907196,
+      "points": [
+        [
+          347.0,
+          234.0
+        ],
+        [
+          530.0,
+          98.0
+        ],
+        [
+          558.0,
+          138.0
+        ],
+        [
+          375.0,
+          274.0
+        ]
+      ]
+    },
+    {
+      "text": "2023-В105989 100",
+      "confidence": 0.9979610443115234,
+      "points": [
+        [
+          389.0,
+          291.0
+        ],
+        [
+          668.0,
+          74.0
+        ],
+        [
+          698.0,
+          114.0
+        ],
+        [
+          419.0,
+          331.0
+        ]
+      ]
+    },
+    {
+      "text": "19090-300",
+      "confidence": 0.9463738203048706,
+      "points": [
+        [
+          416.0,
+          319.0
+        ],
+        [
+          570.0,
+          209.0
+        ],
+        [
+          594.0,
+          244.0
+        ],
+        [
+          440.0,
+          355.0
+        ]
+      ]
+    }
+  ],
+  "rotation_candidates": [
+    {
+      "rotation": 0,
+      "score": 60.45607274770737,
+      "heat": "2023-В105989",
+      "horizontal_heat": true
+    },
+    {
+      "rotation": 90,
+      "score": 6.952703806757927,
+      "heat": "2023-В105989",
+      "horizontal_heat": false
+    },
+    {
+      "rotation": 180,
+      "score": 40.84213238954544,
+      "heat": "",
+      "horizontal_heat": false
+    },
+    {
+      "rotation": 270,
+      "score": 6.261796331405639,
+      "heat": "",
+      "horizontal_heat": false
+    }
+  ],
+  "heat_selection": {
+    "method": "view_consensus",
+    "candidate": "В105989",
+    "support_views": [
+      "original",
+      "baseline_replay",
+      "loose_refine"
+    ],
+    "conflicting_ids": [],
+    "uncertain": false
+  },
+  "error": "",
+  "filename": "Труба №30768 Плавка №2023-В105989 Лист №190903000.jpg",
+  "elapsed_seconds": 5.3815466000232846,
+  "sheet_id": "",
+  "sheet_status": "not_found",
+  "sheet_source": "unknown",
+  "sheet_confidence": null,
+  "sheet_raw": "",
+  "sheet_candidates": [],
+  "file_name": "Труба №30768 Плавка №2023-В105989 Лист №190903000.jpg",
+  "job_id": "8931159ca3a642a1b55be746b5acdb1b",
+  "image_url": "/api/jobs/8931159ca3a642a1b55be746b5acdb1b/image",
+  "image_width": 1280,
+  "image_height": 720,
+  "regions": [
+    {
+      "text": "ММК 17Г1С-У",
+      "confidence": 0.997393786907196,
+      "points": [
+        [
+          347.0,
+          234.0
+        ],
+        [
+          530.0,
+          98.0
+        ],
+        [
+          558.0,
+          138.0
+        ],
+        [
+          375.0,
+          274.0
+        ]
+      ],
+      "index": 1,
+      "crop_url": "/api/jobs/8931159ca3a642a1b55be746b5acdb1b/crops/0.jpg"
+    },
+    {
+      "text": "2023-В105989 100",
+      "confidence": 0.9979610443115234,
+      "points": [
+        [
+          389.0,
+          291.0
+        ],
+        [
+          668.0,
+          74.0
+        ],
+        [
+          698.0,
+          114.0
+        ],
+        [
+          419.0,
+          331.0
+        ]
+      ],
+      "index": 2,
+      "crop_url": "/api/jobs/8931159ca3a642a1b55be746b5acdb1b/crops/1.jpg"
+    },
+    {
+      "text": "19090-300",
+      "confidence": 0.9463738203048706,
+      "points": [
+        [
+          416.0,
+          319.0
+        ],
+        [
+          570.0,
+          209.0
+        ],
+        [
+          594.0,
+          244.0
+        ],
+        [
+          440.0,
+          355.0
+        ]
+      ],
+      "index": 3,
+      "crop_url": "/api/jobs/8931159ca3a642a1b55be746b5acdb1b/crops/2.jpg"
+    }
+  ],
+  "comparison": {
+    "hints": {
+      "heat_id": "В105989",
+      "heat_year": 2023,
+      "sheet_id": "190903000"
+    },
+    "fields": {
+      "heat_id": {
+        "ocr": "В105989",
+        "filename": "В105989",
+        "status": "match"
+      },
+      "heat_year": {
+        "ocr": 2023,
+        "filename": 2023,
+        "status": "match"
+      },
+      "sheet_id": {
+        "ocr": "",
+        "filename": "190903000",
+        "status": "not_found"
+      }
+    }
+  },
+  "csv_url": "/api/jobs/8931159ca3a642a1b55be746b5acdb1b/results.csv",
+  "json_url": "/api/jobs/8931159ca3a642a1b55be746b5acdb1b/result.json"
+}

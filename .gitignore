@@ -1,0 +1,27 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Модели (тяжёлые файлы)
+*.pdiparams
+*.pdmodel
+*.pdopt
+
+# Датасеты и картинки
+data/
+datasets/
+*.jpg
+*.jpeg
+*.png
+
+# IDE
+.vscode/
+.idea/
+
+README.md
+results/

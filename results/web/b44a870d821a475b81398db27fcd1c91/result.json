@@ -1,0 +1,278 @@
+{
+  "text": "12 2209 12020",
+  "heat": "",
+  "heat_id": "",
+  "heat_year": null,
+  "heat_year_source": "unknown",
+  "heat_raw": "",
+  "heat_suffix": "",
+  "heat_corrections": [],
+  "heat_ambiguous": false,
+  "heat_candidates": [],
+  "confidence": 0.9764436483383179,
+  "rotation": 270,
+  "status": "ok",
+  "items": [
+    {
+      "text": "12 2209 12020",
+      "confidence": 0.9764436483383179,
+      "points": [
+        [
+          943.0,
+          0.0
+        ],
+        [
+          1031.0,
+          250.0
+        ],
+        [
+          990.0,
+          265.0
+        ],
+        [
+          902.0,
+          8.0
+        ]
+      ]
+    }
+  ],
+  "rotation_candidates": [
+    {
+      "rotation": 0,
+      "score": 0,
+      "heat": "",
+      "horizontal_heat": false,
+      "text": "",
+      "items": [],
+      "heat_id": "",
+      "heat_year": null,
+      "heat_year_source": "unknown",
+      "heat_raw": "",
+      "heat_suffix": "",
+      "heat_corrections": [],
+      "heat_ambiguous": false,
+      "heat_candidates": []
+    },
+    {
+      "rotation": 90,
+      "score": 11.860039353370667,
+      "heat": "",
+      "horizontal_heat": false,
+      "text": "0Z0Z1 60Z2 Z7",
+      "items": [
+        {
+          "text": "0Z0Z1 60Z2 Z7",
+          "confidence": 0.9123107194900513,
+          "points": [
+            [
+              987.0,
+              265.0
+            ],
+            [
+              901.0,
+              7.0
+            ],
+            [
+              943.0,
+              -1.0
+            ],
+            [
+              1029.0,
+              250.0
+            ]
+          ],
+          "_x": 454.0,
+          "_y": 965.0,
+          "_read_rotation": 90,
+          "_horizontal": true
+        }
+      ],
+      "heat_id": "",
+      "heat_year": null,
+      "heat_year_source": "unknown",
+      "heat_raw": "",
+      "heat_suffix": "",
+      "heat_corrections": [],
+      "heat_ambiguous": false,
+      "heat_candidates": []
+    },
+    {
+      "rotation": 180,
+      "score": 1.5021442085504533,
+      "heat": "",
+      "horizontal_heat": false,
+      "text": "1Z1\n31",
+      "items": [
+        {
+          "text": "1Z1",
+          "confidence": 0.9369094967842102,
+          "points": [
+            [
+              1005.0,
+              190.0
+            ],
+            [
+              965.0,
+              203.0
+            ],
+            [
+              947.0,
+              142.0
+            ],
+            [
+              987.0,
+              130.0
+            ]
+          ],
+          "_x": 274.0,
+          "_y": 552.75,
+          "_read_rotation": 90,
+          "_horizontal": false
+        },
+        {
+          "text": "31",
+          "confidence": 0.5402674674987793,
+          "points": [
+            [
+              963.0,
+              113.0
+            ],
+            [
+              924.0,
+              97.0
+            ],
+            [
+              937.0,
+              61.0
+            ],
+            [
+              976.0,
+              77.0
+            ]
+          ],
+          "_x": 303.0,
+          "_y": 632.0,
+          "_read_rotation": 180,
+          "_horizontal": true
+        }
+      ],
+      "heat_id": "",
+      "heat_year": null,
+      "heat_year_source": "unknown",
+      "heat_raw": "",
+      "heat_suffix": "",
+      "heat_corrections": [],
+      "heat_ambiguous": false,
+      "heat_candidates": []
+    },
+    {
+      "rotation": 270,
+      "score": 12.693767428398132,
+      "heat": "",
+      "horizontal_heat": false,
+      "text": "12 2209 12020",
+      "items": [
+        {
+          "text": "12 2209 12020",
+          "confidence": 0.9764436483383179,
+          "points": [
+            [
+              943.0,
+              0.0
+            ],
+            [
+              1031.0,
+              250.0
+            ],
+            [
+              990.0,
+              265.0
+            ],
+            [
+              902.0,
+              8.0
+            ]
+          ],
+          "_x": 0.0,
+          "_y": 312.5,
+          "_read_rotation": 270,
+          "_horizontal": true
+        }
+      ],
+      "heat_id": "",
+      "heat_year": null,
+      "heat_year_source": "unknown",
+      "heat_raw": "",
+      "heat_suffix": "",
+      "heat_corrections": [],
+      "heat_ambiguous": false,
+      "heat_candidates": []
+    }
+  ],
+  "error": "",
+  "filename": "Труба №19932 Плавка №2023-Z30674 Лист №34.jpg",
+  "elapsed_seconds": 45.69100399990566,
+  "sheet_id": "",
+  "sheet_status": "not_found",
+  "sheet_source": "unknown",
+  "sheet_confidence": null,
+  "sheet_raw": "",
+  "sheet_candidates": [],
+  "file_name": "Труба №19932 Плавка №2023-Z30674 Лист №34.jpg",
+  "job_id": "b44a870d821a475b81398db27fcd1c91",
+  "image_url": "/api/jobs/b44a870d821a475b81398db27fcd1c91/image",
+  "image_width": 1280,
+  "image_height": 720,
+  "regions": [
+    {
+      "text": "12 2209 12020",
+      "confidence": 0.9764436483383179,
+      "points": [
+        [
+          943.0,
+          0.0
+        ],
+        [
+          1031.0,
+          250.0
+        ],
+        [
+          990.0,
+          265.0
+        ],
+        [
+          902.0,
+          8.0
+        ]
+      ],
+      "index": 1,
+      "crop_url": "/api/jobs/b44a870d821a475b81398db27fcd1c91/crops/0.jpg"
+    }
+  ],
+  "comparison": {
+    "hints": {
+      "heat_id": "Z30674",
+      "heat_year": 2023,
+      "sheet_id": "34"
+    },
+    "fields": {
+      "heat_id": {
+        "ocr": "",
+        "filename": "Z30674",
+        "status": "not_found"
+      },
+      "heat_year": {
+        "ocr": null,
+        "filename": 2023,
+        "status": "not_found"
+      },
+      "sheet_id": {
+        "ocr": "",
+        "filename": "34",
+        "status": "not_found"
+      }
+    }
+  },
+  "csv_url": "/api/jobs/b44a870d821a475b81398db27fcd1c91/results.csv",
+  "json_url": "/api/jobs/b44a870d821a475b81398db27fcd1c91/result.json"
+}

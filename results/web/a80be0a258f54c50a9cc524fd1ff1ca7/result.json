@@ -1,0 +1,49 @@
+{
+  "text": "",
+  "heat": "",
+  "confidence": 0.0,
+  "rotation": 0,
+  "status": "error",
+  "items": [],
+  "error": "(Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\\paddle\\fluid\\framework\\new_executor\\instruction\\onednn\\onednn_instruction.cc:118)\n",
+  "filename": "Труба №18997 Плавка №2023-В303529 Лист №190102000.jpg",
+  "elapsed_seconds": 11.252098599914461,
+  "sheet_id": "",
+  "sheet_status": "not_found",
+  "sheet_source": "unknown",
+  "sheet_confidence": null,
+  "sheet_raw": "",
+  "sheet_candidates": [],
+  "file_name": "Труба №18997 Плавка №2023-В303529 Лист №190102000.jpg",
+  "job_id": "a80be0a258f54c50a9cc524fd1ff1ca7",
+  "image_url": "/api/jobs/a80be0a258f54c50a9cc524fd1ff1ca7/image",
+  "image_width": 1280,
+  "image_height": 720,
+  "regions": [],
+  "comparison": {
+    "hints": {
+      "heat_id": "В303529",
+      "heat_year": 2023,
+      "sheet_id": "190102000"
+    },
+    "fields": {
+      "heat_id": {
+        "ocr": null,
+        "filename": "В303529",
+        "status": "not_found"
+      },
+      "heat_year": {
+        "ocr": null,
+        "filename": 2023,
+        "status": "not_found"
+      },
+      "sheet_id": {
+        "ocr": "",
+        "filename": "190102000",
+        "status": "not_found"
+      }
+    }
+  },
+  "csv_url": "/api/jobs/a80be0a258f54c50a9cc524fd1ff1ca7/results.csv",
+  "json_url": "/api/jobs/a80be0a258f54c50a9cc524fd1ff1ca7/result.json"
+}
