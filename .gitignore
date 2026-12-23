@@ -8,7 +8,6 @@ __pycache__/
 *.pyc
 
 # Модели (тяжёлые файлы)
-*.pdiparams
 *.pdmodel
 *.pdopt
 
@@ -23,5 +22,4 @@ datasets/
 .vscode/
 .idea/
 
-README.md
 results/
